@@ -14,6 +14,8 @@ Nous retrouverons tout les element d'un CRUD classique ainsi que des foncitonnem
 ## Ajouter une tache
 
 Pour commencer rendez vous sur le site, ensuite vous avez simplement a cliquer sur le champs text tapper votre tache et appuyer sur entré
+[https://zupimages.net/viewer.php?id=21/25/l9wy.png]
+
 
 
 
